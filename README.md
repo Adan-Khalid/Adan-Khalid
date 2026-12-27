@@ -16,11 +16,11 @@ Click a folder to open it.
 
 <a href="tracking-and-fusion"><img src="tracking-and-fusion/folder.webp" width="100%" alt="Open folder, Tracking and sensor fusion, 1 public project and 2 in progress: a walker and a cyclist tracked on a real radar recording, a simulated robot path corrected by a filter, orientation from motion sensors, radar signatures of a person, a cyclist and a car"></a>
 
-[Radar tracking](https://github.com/Adan-Khalid/radar-perception-tracking) · In progress: orientation and position from motion sensors, tracking objects with a size
+[Radar tracking](https://github.com/Adan-Khalid/radar-perception-tracking) · [IMU and robot localization](https://github.com/Adan-Khalid/imu-ekf-localization) · In progress: tracking objects with a size
 
 <a href="robotics-and-control"><img src="robotics-and-control/folder.webp" width="100%" alt="Open folder, Robotics and control, 2 projects in progress: three controllers flying a simulated drone through one gust, motor thrust against its limit, a wind model, a real robot finding its position from landmarks"></a>
 
-In progress: a drone in wind (simulation), robot position from landmarks
+[Robot position from landmarks](https://github.com/Adan-Khalid/imu-ekf-localization) · In progress: a drone in wind (simulation)
 
 <a href="electronics"><img src="electronics/folder.webp" width="100%" alt="Open folder, Electronics, 1 public project with unfinished layout: a turning 3D view of a drone flight controller board, its power supply schematic, the processor side and the underside"></a>
 
