@@ -30,9 +30,9 @@ Click a folder to open it.
 
 [Wearable ECG quality](https://github.com/Adan-Khalid/ecg-quality-beat-detection) · Research and education only, not diagnosis
 
-<a href="satellites-and-6g"><img src="satellites-and-6g/folder.webp" width="100%" alt="Open folder, Satellites and 6G, 2 projects in progress: satellite radar images of Sindh in May and August 2022 with water marked in blue, a close view of a shoreline, a simulated data frame, and the same frame used as radar"></a>
+<a href="satellites-and-6g"><img src="satellites-and-6g/folder.webp" width="100%" alt="Open folder, Satellites and 6G, 1 public project and 1 in progress: satellite radar images of Sindh in May and August 2022 with water marked in blue, a close view of a shoreline, a simulated data frame, and the same frame used as radar"></a>
 
-In progress: flood maps from satellite radar, radar from 5G and 6G signals (simulation)
+[Flood maps from satellite radar](https://github.com/Adan-Khalid/sar-flood-mapping) · In progress: radar from 5G and 6G signals (simulation)
 
 Every number in these folders comes from a results file in its repository, and each README states its limits.
 
