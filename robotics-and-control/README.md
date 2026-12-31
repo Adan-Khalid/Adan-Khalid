@@ -8,8 +8,8 @@ Sensing only matters if the vehicle can act on it. These projects keep a drone o
 
 | Side | What I did | Result |
 | --- | --- | --- |
-| **Drone in wind** | PID, LQR and MPC fly the same fast figure of eight through a 9 m/s gust, on a model of the PX4 x500. Simulation only, 30 turbulence seeds | Worst push off the path, same design rules: MPC **0.135 m**, LQR 0.233 m, PID 0.329 m. [Code](https://github.com/Adan-Khalid/quadrotor-wind-tracking) |
-| **Motor limits** | When planning around the thrust limit is worth the extra computing, with the same tuning budget for each controller | Tuned LQR and MPC tie at **0.082 m**, PID 0.128 m. The MPC only helps once a motor runs out of thrust. [Code](https://github.com/Adan-Khalid/quadrotor-wind-tracking) |
+| **Drone in wind** | PID, LQR and MPC fly the same fast figure of eight through a 9 m/s gust, on a model of the PX4 x500. Simulation only, 30 turbulence seeds | Worst push off the path for one gust, before tuning: MPC **0.135 m**, LQR 0.233 m, PID 0.329 m. With a better motor limiter the LQR reaches 0.133 m, so the MPC only beats plain clipping. [Code](https://github.com/Adan-Khalid/quadrotor-wind-tracking) |
+| **Motor limits** | When planning around the thrust limit is worth the extra computing, with the same tuning budget for each controller | Tuned LQR and MPC tie at **0.082 m** for the same gust, PID 0.128 m. The MPC only helps once a motor runs out of thrust. [Code](https://github.com/Adan-Khalid/quadrotor-wind-tracking) |
 | **Robot position** | Odometry from speed commands drifts; sightings of known landmarks pull it back. Tested on recordings of real robots | **0.143 m** median error on 10 real runs; odometry alone 3.75 m. [Code](https://github.com/Adan-Khalid/imu-ekf-localization) |
 | **Smart cane** | NexaCane, my final-year project in a team of four: warns visually impaired people about obstacles | In progress. |
 
