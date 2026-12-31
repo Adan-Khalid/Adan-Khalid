@@ -22,9 +22,9 @@ Click a folder to open it.
 
 [Drone in wind, simulation](https://github.com/Adan-Khalid/quadrotor-wind-tracking) · [Robot position from landmarks](https://github.com/Adan-Khalid/imu-ekf-localization)
 
-<a href="electronics"><img src="electronics/folder.webp" width="100%" alt="Open folder, Electronics, 1 public project with unfinished layout: a turning 3D view of a drone flight controller board, its power supply schematic, the processor side and the underside"></a>
+<a href="electronics"><img src="electronics/folder.webp" width="100%" alt="Open folder, Electronics, 1 public project: a turning 3D view of a drone flight controller board, its power supply schematic, its four routed copper layers, and the sensor side"></a>
 
-[Drone flight controller](https://github.com/Adan-Khalid/drone-flight-controller) · Schematic finished, board layout not finished, not built
+[Drone flight controller](https://github.com/Adan-Khalid/drone-flight-controller) · Finished 4-layer board design, not built
 
 <a href="biomedical-signals"><img src="biomedical-signals/folder.webp" width="100%" alt="Open folder, Biomedical signals, 1 public project: a raw wearable ECG trace, 38.6 hours of one recording judged by the model and by experts, the steps that find each heartbeat, and examples of clean, usable and unusable signal"></a>
 
