@@ -14,13 +14,13 @@ Click a folder to open it.
 
 [FMCW pipeline](https://github.com/Adan-Khalid/fmcw-radar-pipeline) · [MIMO direction finding](https://github.com/Adan-Khalid/mimo-radar-doa-calibration) · [Waveform design](https://github.com/Adan-Khalid/radar-waveform-design) · [CFAR against a neural network](https://github.com/Adan-Khalid/cfar-vs-learned-detection)
 
-<a href="tracking-and-fusion"><img src="tracking-and-fusion/folder.webp" width="100%" alt="Open folder, Tracking and sensor fusion, 1 public project and 2 in progress: a walker and a cyclist tracked on a real radar recording, a simulated robot path corrected by a filter, orientation from motion sensors, radar signatures of a person, a cyclist and a car"></a>
+<a href="tracking-and-fusion"><img src="tracking-and-fusion/folder.webp" width="100%" alt="Open folder, Tracking and sensor fusion, 2 public projects and 1 in progress: a walker and a cyclist tracked on a real radar recording, camera view from a handheld sensor whose tilt is estimated, a real robot path estimated by a filter beside the true path, radar signatures of a person, a cyclist and a car"></a>
 
 [Radar tracking](https://github.com/Adan-Khalid/radar-perception-tracking) · [IMU and robot localization](https://github.com/Adan-Khalid/imu-ekf-localization) · In progress: tracking objects with a size
 
-<a href="robotics-and-control"><img src="robotics-and-control/folder.webp" width="100%" alt="Open folder, Robotics and control, 2 projects in progress: three controllers flying a simulated drone through one gust, motor thrust against its limit, a wind model, a real robot finding its position from landmarks"></a>
+<a href="robotics-and-control"><img src="robotics-and-control/folder.webp" width="100%" alt="Open folder, Robotics and control, 2 public projects: a PX4 x500 drone model flying a figure of eight through a gust in simulation, its four motors against their thrust limit, a real robot finding its position from landmarks"></a>
 
-[Robot position from landmarks](https://github.com/Adan-Khalid/imu-ekf-localization) · In progress: a drone in wind (simulation)
+[Drone in wind, simulation](https://github.com/Adan-Khalid/quadrotor-wind-tracking) · [Robot position from landmarks](https://github.com/Adan-Khalid/imu-ekf-localization)
 
 <a href="electronics"><img src="electronics/folder.webp" width="100%" alt="Open folder, Electronics, 1 public project with unfinished layout: a turning 3D view of a drone flight controller board, its power supply schematic, the processor side and the underside"></a>
 
@@ -45,4 +45,4 @@ Every number in these folders comes from a results file in its repository, and e
 
 MATLAB, Python, KiCad, Git and GitHub Actions
 
-<sub>Radar and camera recordings: Gao et al., University of Washington, CC BY 4.0. ECG: BUT QDB, PhysioNet, CC BY 4.0. Contains modified Copernicus Sentinel data 2022. Faces in the two-people scene are blurred.</sub>
+<sub>Radar and camera recordings: Gao et al., University of Washington, CC BY 4.0. ECG: BUT QDB, PhysioNet, CC BY 4.0. Handheld sensor: TUM VI, CC BY 4.0. Contains modified Copernicus Sentinel data 2022. Drone model: PX4 x500, Rudis Laboratories, BSD-3-Clause; sky and grass photos: Poly Haven, CC0. Faces in the two-people scene are blurred.</sub>
